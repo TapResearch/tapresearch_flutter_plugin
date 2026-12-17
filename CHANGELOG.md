@@ -1,7 +1,8 @@
 ## 3.7.4
 
-* iOS SDK updated to 3.7.?
-  - ??
+* iOS SDK updated to 3.7.8
+  - Exposed 2 new fields for TRSurvey object: epc and conversionRate
+  - Update internal navigation bar
 
 * Android SDK updated to 3.7.6
   - Exposed 2 new fields for TRSurvey object: epc and conversionRate

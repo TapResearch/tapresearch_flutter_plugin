@@ -107,7 +107,7 @@ public final class TapresearchFlutterPlugin: NSObject, FlutterPlugin,
     TapResearchSDKDelegate, TapResearchRewardDelegate,
     TapResearchQuickQuestionDelegate, TapResearchSurveysDelegate {
 
-	@objc public static let packageVersion: String = "3.7.3"
+	@objc public static let packageVersion: String = "3.7.4"
 
     private var channel: FlutterMethodChannel!
     private var hasRewardCallback = false
