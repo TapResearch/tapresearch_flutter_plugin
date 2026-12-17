@@ -301,6 +301,8 @@ class TapresearchFlutterPlugin : FlutterPlugin, MethodCallHandler {
         "pre_sale_reward_amount" to survey.preSaleRewardAmount,
         "is_hot_tile" to survey.isHotTile,
         "category" to survey.category,
+        "epc" to survey.epc,
+        "conversion_rate" to survey.conversionRate,
     )
 
     private fun placementDetailsToMap(details: TRPlacementDetails): Map<String, Any?> = mapOf(
