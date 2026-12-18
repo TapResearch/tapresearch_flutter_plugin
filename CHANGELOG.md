@@ -1,8 +1,8 @@
 ## 3.7.4
 
-* iOS SDK updated to 3.7.8
-  - Exposed 2 new fields for TRSurvey object: epc and conversionRate
-  - Update internal navigation bar
+* Added iOS Swift Package Manager support with TapResearch iOS SDK 3.7.7--xc26.
+  - Migrated the iOS example to Swift Package Manager.
+  - CocoaPods builds use TapResearch iOS SDK 3.7.4.
 
 * Android SDK updated to 3.7.6
   - Exposed 2 new fields for TRSurvey object: epc and conversionRate

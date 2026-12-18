@@ -13,7 +13,7 @@ In-app Monetization SDK via Surveys by TapResearch (iOS & Android)
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'TapResearch' => 'support@tapresearch.com' }
   s.source           = { :path => '.' }
-  s.source_files     = 'Classes/**/*'
+  s.source_files     = 'tapresearch_flutter_plugin/Sources/tapresearch_flutter_plugin/**/*.swift'
   s.dependency 'Flutter'
   s.dependency 'TapResearch', '3.7.4'
   s.platform = :ios, '15.0'
@@ -23,6 +23,6 @@ In-app Monetization SDK via Surveys by TapResearch (iOS & Android)
   s.swift_version = '5.0'
 
   s.resource_bundles = {
-    'tapresearch_flutter_plugin_privacy' => ['Resources/PrivacyInfo.xcprivacy']
+    'tapresearch_flutter_plugin_privacy' => ['tapresearch_flutter_plugin/Sources/tapresearch_flutter_plugin/PrivacyInfo.xcprivacy']
   }
 end

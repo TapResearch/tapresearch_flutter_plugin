@@ -1,6 +1,8 @@
 # tapresearch_flutter_plugin_example
 
-Demonstrates how to use tapresearch_flutter_plugin.
+This app demonstrates the TapResearch Flutter plugin on iOS and Android. Start
+an emulator or simulator, or connect a device, before running the app.
 
-This example app runs on iOS and Android.  Please make sure an emulator or connected device
-is up and running before launching.
+See the [plugin setup instructions](../README.md#getting-started) for platform
+requirements and commands. The iOS example resolves its native dependencies via
+Swift Package Manager when built with Flutter.

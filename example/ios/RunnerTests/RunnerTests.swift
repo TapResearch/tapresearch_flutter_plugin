@@ -1,27 +1,23 @@
 import Flutter
-import UIKit
 import XCTest
+import tapresearch_flutter_plugin
 
-
-@testable import tapresearch_flutter_plugin
-
-// This demonstrates a simple unit test of the Swift portion of this plugin's implementation.
-//
-// See https://developer.apple.com/documentation/xctest for more information about using XCTest.
-
-class RunnerTests: XCTestCase {
-
-  func testGetPlatformVersion() {
+//MARK: - RunnerTests
+/// ---------------------------------------------------------------------------------------------
+/// ---------------------------------------------------------------------------------------------
+final class RunnerTests: XCTestCase {
+  /// ---------------------------------------------------------------------------------------------
+  /// Verifies that the plugin calls the linked TapResearch SDK and returns a boolean readiness value.
+  func testIsReadyReturnsBool() {
     let plugin = TapresearchFlutterPlugin()
+    let call = FlutterMethodCall(methodName: "isReady", arguments: nil)
+    let response = expectation(description: "The plugin returns SDK readiness")
 
-    let call = FlutterMethodCall(methodName: "getPlatformVersion", arguments: [])
-
-    let resultExpectation = expectation(description: "result block must be called.")
     plugin.handle(call) { result in
-      XCTAssertEqual(result as! String, "iOS " + UIDevice.current.systemVersion)
-      resultExpectation.fulfill()
+      XCTAssertNotNil(result as? Bool)
+      response.fulfill()
     }
-    waitForExpectations(timeout: 1)
-  }
 
+    wait(for: [response], timeout: 1)
+  }
 }

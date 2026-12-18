@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "tapresearch-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/TapResearch/TapResearch-iOS-SDK.git",
+      "state" : {
+        "revision" : "4a08e683dd297a910d76e806f614dcd5b0f14f7b",
+        "version" : "3.7.7--xc26"
+      }
+    }
+  ],
+  "version" : 2
+}

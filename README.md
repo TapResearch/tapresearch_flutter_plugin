@@ -14,27 +14,35 @@ native Swift (iOS) and Kotlin (Android) implementations.
 
 ## Getting Started
 
-Run the example app bundled within this plugin.
+### iOS
 
-> [!NOTE]
-> You must have Flutter, Android SDK, Android Studio, Xcode, & Coco-Pods installed on your computer.
+With Swift Package Manager enabled, Flutter installs the iOS SDK through this
+plugin. The package pins TapResearch iOS SDK `3.7.7--xc26` and requires iOS 15 or
+later. Build with Xcode 26 or later. See the
+[iOS dependency diagram](docs/ios-swift-package-dependencies.svg).
 
-- To run Android example app: 
-  - start your emulator or connect physical device
-  - cd example
-  - flutter run
-  
-- To run iOS example app:
-  - cd example/ios
-  - remove Podfile.lock and Pods
-  - pod install
-  - Using Xcode, open Runner.xcworkspace
-  
-- If you need to change the API TOKEN and/or User Identifier, please modify 
-example/lib/main.dart and re-run.  However, the values provided in the example should work fine.
+To run the iOS example, use Flutter 3.44 or later. The example was verified
+with Flutter 3.50.3. Start an iOS simulator or connect a device, then run the
+following commands.
 
-> [!NOTE]
-> API TOKEN and User Identifier will be different for iOS and Android.
+```sh
+cd example
+flutter pub get
+flutter run -d <device-id>
+```
+
+After the first Flutter build, you can open `example/ios/Runner.xcworkspace`
+in Xcode. The example uses Swift Package Manager. Existing apps that build this
+plugin with CocoaPods can still use the podspec, which pins TapResearch iOS
+SDK 3.7.4.
+
+### Android
+
+Start an Android emulator or connect a device, then run `flutter run` from
+`example`.
+
+To change the demo API token or user identifier, edit `example/lib/main.dart`.
+The demo uses different values on iOS and Android.
 
 ## Typical Usage
 

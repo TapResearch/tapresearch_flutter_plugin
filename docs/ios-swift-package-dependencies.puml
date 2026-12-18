@@ -1,0 +1,18 @@
+@startuml
+title TapResearch Flutter plugin on iOS
+top to bottom direction
+skinparam shadowing false
+
+component "Host app / example Runner" as App
+component "FlutterGeneratedPluginSwiftPackage" as Generated
+component "tapresearch_flutter_plugin" as Plugin
+component "FlutterFramework" as Flutter
+component "TapResearchSDK XCFramework\n3.7.7--xc26" as SDK
+artifact "PrivacyInfo.xcprivacy" as Privacy
+
+App --> Generated : links
+Generated --> Plugin : resolves local package
+Plugin --> Flutter : registers the method channel
+Plugin --> SDK : links native SDK
+Plugin --> Privacy : bundles manifest
+@enduml
