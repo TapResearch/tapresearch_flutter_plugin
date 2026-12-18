@@ -36,7 +36,7 @@ class TapresearchFlutterPlugin : FlutterPlugin, MethodCallHandler {
     companion object {
 
         // edit to be same as tapresearch_flutter_plugin version in pubspec.yaml!
-        const val VERSION = "3.7.3"
+        const val VERSION = "3.7.4"
     }
 
     private var applicationContext: WeakReference<Context>? = null
@@ -301,6 +301,8 @@ class TapresearchFlutterPlugin : FlutterPlugin, MethodCallHandler {
         "pre_sale_reward_amount" to survey.preSaleRewardAmount,
         "is_hot_tile" to survey.isHotTile,
         "category" to survey.category,
+        "epc" to survey.epc,
+        "conversion_rate" to survey.conversionRate,
     )
 
     private fun placementDetailsToMap(details: TRPlacementDetails): Map<String, Any?> = mapOf(

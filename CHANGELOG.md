@@ -1,10 +1,24 @@
+## 3.7.4
+
+* iOS SDK updated to 3.7.8
+  - Exposed 2 new fields for TRSurvey object: epc and conversionRate
+  - Update internal navigation bar
+
+* Android SDK updated to 3.7.6
+  - Exposed 2 new fields for TRSurvey object: epc and conversionRate
+  - Fixed edge-to-edge wall navigation buttons cut-off issue with certain Samsung devices (S24+)
+  - Updated navigation bar logic
+  - Optimized proguard and consumer rules
+  - Fixed internal bug where lifecycle process observer was not registering properly
+
+
 ## 3.7.3
 
 * iOS SDK updated to 3.7.4
   - Internal bug fixes and performance improvements
   
 * Android SDK updated to 3.7.3
-  - - Internal bug fixes and performance improvements
+  - Internal bug fixes and performance improvements
 
 ## 3.8.0--rc1
 

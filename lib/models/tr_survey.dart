@@ -9,6 +9,9 @@ class TRSurvey {
   final double? preSaleRewardAmount;
   final bool? isHotTile;
   final String? category;
+  final double? epc;
+  final double? conversionRate;
+
 
   TRSurvey({
     this.surveyId,
@@ -21,6 +24,8 @@ class TRSurvey {
     this.preSaleRewardAmount,
     this.isHotTile,
     this.category,
+    this.epc,
+    this.conversionRate,
   });
 
   factory TRSurvey.fromJson(Map<String, dynamic> json) => TRSurvey(
@@ -34,6 +39,8 @@ class TRSurvey {
         preSaleRewardAmount: (json['pre_sale_reward_amount'] as num?)?.toDouble(),
         isHotTile: json['is_hot_tile'] as bool?,
         category: json['category'] as String?,
+        epc: (json['epc'] as num?)?.toDouble(),
+        conversionRate: (json['conversion_rate'] as num?)?.toDouble(),
       );
 
   Map<String, dynamic> toJson() => {
@@ -47,6 +54,8 @@ class TRSurvey {
         'pre_sale_reward_amount': preSaleRewardAmount,
         'is_hot_tile': isHotTile,
         'category': category,
+        'epc': epc,
+        'conversion_rate': conversionRate,
       };
 }
 
